@@ -1,6 +1,6 @@
 # 🤖 MONITORING.md — goruslugimsk.ru
 
-**Дата:** 28.11.2026 | **Статус:** CRITICAL | **Финальный вердикт:** NOT SAFE UNTIL FIXED
+**Дата:** 29.11.2026 | **Статус:** CRITICAL | **Финальный вердикт:** NOT SAFE UNTIL FIXED
 
 ---
 
@@ -52,12 +52,12 @@
 
 | URL | HTTP | Response Time | Notes |
 |---|---|---:|---|
-| / | ❌ 0 | 534 мс | FAIL |
-| /uslugi/dezinfekciya/ | ❌ 0 | 460 мс | FAIL |
-| /uslugi/dezinsekciya/ | ❌ 0 | 386 мс | FAIL |
-| /uslugi/deratizaciya/ | ❌ 0 | 469 мс | FAIL |
-| /blog/ | ❌ 0 | 515 мс | FAIL |
-| /contacts/ | ❌ 0 | 625 мс | FAIL |
+| / | ❌ 0 | 263 мс | FAIL |
+| /uslugi/dezinfekciya/ | ❌ 0 | 509 мс | FAIL |
+| /uslugi/dezinsekciya/ | ❌ 0 | 287 мс | FAIL |
+| /uslugi/deratizaciya/ | ❌ 0 | 280 мс | FAIL |
+| /blog/ | ❌ 0 | 521 мс | FAIL |
+| /contacts/ | ❌ 0 | 464 мс | FAIL |
 
 ---
 
@@ -187,4 +187,4 @@
 
 ---
 
-**Последнее обновление:** 28.11.2026 17:52 MSK
+**Последнее обновление:** 29.11.2026 17:51 MSK
