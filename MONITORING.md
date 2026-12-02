@@ -1,6 +1,6 @@
 # 🤖 MONITORING.md — goruslugimsk.ru
 
-**Дата:** 30.11.2026 | **Статус:** CRITICAL | **Финальный вердикт:** NOT SAFE UNTIL FIXED
+**Дата:** 02.12.2026 | **Статус:** CRITICAL | **Финальный вердикт:** NOT SAFE UNTIL FIXED
 
 ---
 
@@ -23,11 +23,11 @@
 
 | Severity | Check | Problem | Impact | Action |
 |---|---|---|---|---|
-| CRITICAL | Site Health | / недоступен (HTTPSConnectionPool(host='goruslugimsk.ru', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'goruslugimsk.ru'. (_ssl.c:1018)")))) | Страница не отвечает | Проверить инфраструктуру/CDN |
+| CRITICAL | Site Health | / недоступен (HTTPSConnectionPool(host='goruslugimsk.ru', port=443): Read timed out. (read timeout=15)) | Страница не отвечает | Проверить инфраструктуру/CDN |
 | CRITICAL | Site Health | /uslugi/dezinfekciya/ недоступен (HTTPSConnectionPool(host='goruslugimsk.ru', port=443): Max retries exceeded with url: /uslugi/dezinfekciya/ (Caused by SSLError(SSLCertVerificationError(1, "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'goruslugimsk.ru'. (_ssl.c:1018)")))) | Страница не отвечает | Проверить инфраструктуру/CDN |
 | CRITICAL | Site Health | /uslugi/dezinsekciya/ недоступен (HTTPSConnectionPool(host='goruslugimsk.ru', port=443): Max retries exceeded with url: /uslugi/dezinsekciya/ (Caused by SSLError(SSLCertVerificationError(1, "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'goruslugimsk.ru'. (_ssl.c:1018)")))) | Страница не отвечает | Проверить инфраструктуру/CDN |
 | CRITICAL | Site Health | /uslugi/deratizaciya/ недоступен (HTTPSConnectionPool(host='goruslugimsk.ru', port=443): Max retries exceeded with url: /uslugi/deratizaciya/ (Caused by SSLError(SSLCertVerificationError(1, "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'goruslugimsk.ru'. (_ssl.c:1018)")))) | Страница не отвечает | Проверить инфраструктуру/CDN |
-| CRITICAL | Site Health | /blog/ недоступен (HTTPSConnectionPool(host='goruslugimsk.ru', port=443): Max retries exceeded with url: /blog/ (Caused by SSLError(SSLCertVerificationError(1, "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'goruslugimsk.ru'. (_ssl.c:1018)")))) | Страница не отвечает | Проверить инфраструктуру/CDN |
+| CRITICAL | Site Health | /blog/ недоступен (HTTPSConnectionPool(host='goruslugimsk.ru', port=443): Read timed out. (read timeout=15)) | Страница не отвечает | Проверить инфраструктуру/CDN |
 | CRITICAL | Site Health | /contacts/ недоступен (HTTPSConnectionPool(host='goruslugimsk.ru', port=443): Max retries exceeded with url: /contacts/ (Caused by SSLError(SSLCertVerificationError(1, "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'goruslugimsk.ru'. (_ssl.c:1018)")))) | Страница не отвечает | Проверить инфраструктуру/CDN |
 | CRITICAL | Sitemap | sitemap-index.xml → HTTP 0 | Поисковики не получат список карт | Проверить SSG-пайплайн |
 | CRITICAL | Robots | robots.txt → HTTP 0 | Поисковики не получат правила краулинга | Проверить статику |
@@ -52,12 +52,12 @@
 
 | URL | HTTP | Response Time | Notes |
 |---|---|---:|---|
-| / | ❌ 0 | 274 мс | FAIL |
-| /uslugi/dezinfekciya/ | ❌ 0 | 522 мс | FAIL |
-| /uslugi/dezinsekciya/ | ❌ 0 | 545 мс | FAIL |
-| /uslugi/deratizaciya/ | ❌ 0 | 470 мс | FAIL |
-| /blog/ | ❌ 0 | 525 мс | FAIL |
-| /contacts/ | ❌ 0 | 527 мс | FAIL |
+| / | ❌ 0 | 15211 мс | FAIL |
+| /uslugi/dezinfekciya/ | ❌ 0 | 393 мс | FAIL |
+| /uslugi/dezinsekciya/ | ❌ 0 | 391 мс | FAIL |
+| /uslugi/deratizaciya/ | ❌ 0 | 377 мс | FAIL |
+| /blog/ | ❌ 0 | 15212 мс | FAIL |
+| /contacts/ | ❌ 0 | 377 мс | FAIL |
 
 ---
 
@@ -187,4 +187,4 @@
 
 ---
 
-**Последнее обновление:** 30.11.2026 20:58 MSK
+**Последнее обновление:** 02.12.2026 03:52 MSK
