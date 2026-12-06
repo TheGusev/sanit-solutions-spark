@@ -1,6 +1,6 @@
 # 🤖 MONITORING.md — goruslugimsk.ru
 
-**Дата:** 05.12.2026 | **Статус:** STABLE | **Финальный вердикт:** SAFE TO KEEP LIVE
+**Дата:** 06.12.2026 | **Статус:** STABLE | **Финальный вердикт:** SAFE TO KEEP LIVE
 
 ---
 
@@ -15,13 +15,7 @@
 
 ### Что изменилось с прошлого запуска
 
-- sitemap URLs: 0 → 1077 (+1077)
-- service URLs: 0 → 667 (+667)
-- blog URLs: 0 → 203 (+203)
-- district URLs: 0 → 131 (+131)
-- MO city URLs: 0 → 71 (+71)
-- mole city URLs: 0 → 24 (+24)
-- Все критичные алерты устранены ✅
+Существенных изменений не обнаружено.
 
 ---
 
@@ -35,12 +29,12 @@
 
 | URL | HTTP | Response Time | Notes |
 |---|---|---:|---|
-| / | ✅ 200 | 1110 мс | — |
-| /uslugi/dezinfekciya/ | ✅ 200 | 1086 мс | — |
-| /uslugi/dezinsekciya/ | ✅ 200 | 1116 мс | — |
-| /uslugi/deratizaciya/ | ✅ 200 | 768 мс | — |
-| /blog/ | ✅ 200 | 777 мс | — |
-| /contacts/ | ✅ 200 | 922 мс | — |
+| / | ✅ 200 | 1213 мс | — |
+| /uslugi/dezinfekciya/ | ✅ 200 | 1221 мс | — |
+| /uslugi/dezinsekciya/ | ✅ 200 | 1180 мс | — |
+| /uslugi/deratizaciya/ | ✅ 200 | 806 мс | — |
+| /blog/ | ✅ 200 | 1135 мс | — |
+| /contacts/ | ✅ 200 | 698 мс | — |
 
 ---
 
@@ -111,9 +105,9 @@
 
 | Check | Result | Notes |
 |---|---|---|
-| Avg response time (key URLs) | 963 мс | Порог: 3000 мс |
+| Avg response time (key URLs) | 1042 мс | Порог: 3000 мс |
 | Largest HTML sample | 122.1 KB | Из representative audit |
-| SSL сертификат | ✅ 04.03.2027 | 89 дн. до истечения |
+| SSL сертификат | ✅ 04.03.2027 | 88 дн. до истечения |
 | PageSpeed Insights | unavailable | Источник данных не подключён |
 | Bundle size | unavailable | Не измеряется в runtime-мониторе |
 
@@ -123,16 +117,16 @@
 
 | Metric | Current | Previous | Delta |
 |---|---:|---:|---:|
-| total sitemap URLs | 1077 | 0 | +1077 |
-| service URLs | 667 | 0 | +667 |
-| blog URLs | 203 | 0 | +203 |
-| district URLs | 131 | 0 | +131 |
-| MO city URLs | 71 | 0 | +71 |
-| mole city URLs | 24 | 0 | +24 |
-| representative failures | 0 | 10 | -10 |
-| critical alerts | 0 | 21 | -21 |
-| warnings | 0 | 1 | -1 |
-| avg response time (мс) | 963 | 0 | +963 |
+| total sitemap URLs | 1077 | 1077 | 0 |
+| service URLs | 667 | 667 | 0 |
+| blog URLs | 203 | 203 | 0 |
+| district URLs | 131 | 131 | 0 |
+| MO city URLs | 71 | 71 | 0 |
+| mole city URLs | 24 | 24 | 0 |
+| representative failures | 0 | 0 | 0 |
+| critical alerts | 0 | 0 | 0 |
+| warnings | 0 | 0 | 0 |
+| avg response time (мс) | 1042 | 963 | +79 |
 
 ---
 
@@ -166,4 +160,4 @@
 
 ---
 
-**Последнее обновление:** 05.12.2026 18:00 MSK
+**Последнее обновление:** 06.12.2026 18:00 MSK
