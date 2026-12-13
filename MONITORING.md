@@ -29,12 +29,12 @@
 
 | URL | HTTP | Response Time | Notes |
 |---|---|---:|---|
-| / | ✅ 200 | 1109 мс | — |
-| /uslugi/dezinfekciya/ | ✅ 200 | 1061 мс | — |
-| /uslugi/dezinsekciya/ | ✅ 200 | 1074 мс | — |
-| /uslugi/deratizaciya/ | ✅ 200 | 1174 мс | — |
-| /blog/ | ✅ 200 | 2906 мс | — |
-| /contacts/ | ✅ 200 | 665 мс | — |
+| / | ✅ 200 | 792 мс | — |
+| /uslugi/dezinfekciya/ | ✅ 200 | 763 мс | — |
+| /uslugi/dezinsekciya/ | ✅ 200 | 845 мс | — |
+| /uslugi/deratizaciya/ | ✅ 200 | 2357 мс | — |
+| /blog/ | ✅ 200 | 826 мс | — |
+| /contacts/ | ✅ 200 | 643 мс | — |
 
 ---
 
@@ -105,7 +105,7 @@
 
 | Check | Result | Notes |
 |---|---|---|
-| Avg response time (key URLs) | 1331 мс | Порог: 3000 мс |
+| Avg response time (key URLs) | 1037 мс | Порог: 3000 мс |
 | Largest HTML sample | 122.1 KB | Из representative audit |
 | SSL сертификат | ✅ 04.03.2027 | 81 дн. до истечения |
 | PageSpeed Insights | unavailable | Источник данных не подключён |
@@ -126,7 +126,7 @@
 | representative failures | 0 | 0 | 0 |
 | critical alerts | 0 | 0 | 0 |
 | warnings | 0 | 0 | 0 |
-| avg response time (мс) | 1331 | 746 | +585 |
+| avg response time (мс) | 1037 | 1331 | -294 |
 
 ---
 
@@ -160,4 +160,4 @@
 
 ---
 
-**Последнее обновление:** 13.12.2026 00:24 MSK
+**Последнее обновление:** 13.12.2026 23:43 MSK
