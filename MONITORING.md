@@ -1,6 +1,6 @@
 # 🤖 MONITORING.md — goruslugimsk.ru
 
-**Дата:** 26.12.2026 | **Статус:** STABLE | **Финальный вердикт:** SAFE TO KEEP LIVE
+**Дата:** 27.12.2026 | **Статус:** STABLE | **Финальный вердикт:** SAFE TO KEEP LIVE
 
 ---
 
@@ -29,12 +29,12 @@
 
 | URL | HTTP | Response Time | Notes |
 |---|---|---:|---|
-| / | ✅ 200 | 978 мс | — |
-| /uslugi/dezinfekciya/ | ✅ 200 | 915 мс | — |
-| /uslugi/dezinsekciya/ | ✅ 200 | 1024 мс | — |
-| /uslugi/deratizaciya/ | ✅ 200 | 684 мс | — |
-| /blog/ | ✅ 200 | 698 мс | — |
-| /contacts/ | ✅ 200 | 538 мс | — |
+| / | ✅ 200 | 907 мс | — |
+| /uslugi/dezinfekciya/ | ✅ 200 | 1011 мс | — |
+| /uslugi/dezinsekciya/ | ✅ 200 | 990 мс | — |
+| /uslugi/deratizaciya/ | ✅ 200 | 1256 мс | — |
+| /blog/ | ✅ 200 | 876 мс | — |
+| /contacts/ | ✅ 200 | 579 мс | — |
 
 ---
 
@@ -105,9 +105,9 @@
 
 | Check | Result | Notes |
 |---|---|---|
-| Avg response time (key URLs) | 806 мс | Порог: 3000 мс |
+| Avg response time (key URLs) | 936 мс | Порог: 3000 мс |
 | Largest HTML sample | 122.1 KB | Из representative audit |
-| SSL сертификат | ✅ 04.03.2027 | 68 дн. до истечения |
+| SSL сертификат | ✅ 04.03.2027 | 67 дн. до истечения |
 | PageSpeed Insights | unavailable | Источник данных не подключён |
 | Bundle size | unavailable | Не измеряется в runtime-мониторе |
 
@@ -126,7 +126,7 @@
 | representative failures | 0 | 0 | 0 |
 | critical alerts | 0 | 0 | 0 |
 | warnings | 0 | 0 | 0 |
-| avg response time (мс) | 806 | 1073 | -267 |
+| avg response time (мс) | 936 | 806 | +130 |
 
 ---
 
@@ -160,4 +160,4 @@
 
 ---
 
-**Последнее обновление:** 26.12.2026 15:14 MSK
+**Последнее обновление:** 27.12.2026 15:28 MSK
