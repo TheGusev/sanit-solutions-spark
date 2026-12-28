@@ -1,6 +1,6 @@
 # 🤖 MONITORING.md — goruslugimsk.ru
 
-**Дата:** 27.12.2026 | **Статус:** STABLE | **Финальный вердикт:** SAFE TO KEEP LIVE
+**Дата:** 28.12.2026 | **Статус:** CRITICAL | **Финальный вердикт:** NOT SAFE UNTIL FIXED
 
 ---
 
@@ -10,18 +10,20 @@
 - Build / SSG: **OK**
 - Canonical / Sitemap / Indexability: **OK**
 - Schema: **OK**
-- Conversion / Analytics: **OK**
+- Conversion / Analytics: **FAIL**
 - Performance / Cache: **OK**
 
 ### Что изменилось с прошлого запуска
 
-Существенных изменений не обнаружено.
+- Появились критичные алерты: 1
 
 ---
 
 ## 2. Critical Alerts
 
-✅ Critical issues not detected
+| Severity | Check | Problem | Impact | Action |
+|---|---|---|---|---|
+| CRITICAL | Conversion | На главной нет Telegram CTA | Потеря канала конверсии | Проверить FloatingButtons.tsx |
 
 ---
 
@@ -29,12 +31,12 @@
 
 | URL | HTTP | Response Time | Notes |
 |---|---|---:|---|
-| / | ✅ 200 | 907 мс | — |
-| /uslugi/dezinfekciya/ | ✅ 200 | 1011 мс | — |
-| /uslugi/dezinsekciya/ | ✅ 200 | 990 мс | — |
-| /uslugi/deratizaciya/ | ✅ 200 | 1256 мс | — |
-| /blog/ | ✅ 200 | 876 мс | — |
-| /contacts/ | ✅ 200 | 579 мс | — |
+| / | ✅ 200 | 1179 мс | — |
+| /uslugi/dezinfekciya/ | ✅ 200 | 1244 мс | — |
+| /uslugi/dezinsekciya/ | ✅ 200 | 1058 мс | — |
+| /uslugi/deratizaciya/ | ✅ 200 | 1102 мс | — |
+| /blog/ | ✅ 200 | 3000 мс | — |
+| /contacts/ | ✅ 200 | 2041 мс | — |
 
 ---
 
@@ -94,7 +96,7 @@
 
 | Check | Result | Notes |
 |---|---|---|
-| Telegram CTA на главной | ✅ present | — |
+| Telegram CTA на главной | ❌ missing | Проверить FloatingButtons.tsx |
 | all_conversions composite goal | ⚠️ not in HTML | Может быть в JS-bundle |
 | Yandex Metrika counter | ✅ 105828040 | — |
 | handle-lead edge function | ⚠️ HTTPSConnectionPool(host='gimkzlozhwwgetlgtgvj.supabase.co', port=443): Max retries exceeded with url: /functions/v1/handle-lead (Caused by NameResolutionError("HTTPSConnection(host='gimkzlozhwwgetlgtgvj.supabase.co', port=443): Failed to resolve 'gimkzlozhwwgetlgtgvj.supabase.co' ([Errno -2] Name or service not known)")) | Lead flow может быть нарушен |
@@ -105,9 +107,9 @@
 
 | Check | Result | Notes |
 |---|---|---|
-| Avg response time (key URLs) | 936 мс | Порог: 3000 мс |
+| Avg response time (key URLs) | 1604 мс | Порог: 3000 мс |
 | Largest HTML sample | 122.1 KB | Из representative audit |
-| SSL сертификат | ✅ 04.03.2027 | 67 дн. до истечения |
+| SSL сертификат | ✅ 04.03.2027 | 66 дн. до истечения |
 | PageSpeed Insights | unavailable | Источник данных не подключён |
 | Bundle size | unavailable | Не измеряется в runtime-мониторе |
 
@@ -124,9 +126,9 @@
 | MO city URLs | 71 | 71 | 0 |
 | mole city URLs | 24 | 24 | 0 |
 | representative failures | 0 | 0 | 0 |
-| critical alerts | 0 | 0 | 0 |
+| critical alerts | 1 | 0 | +1 |
 | warnings | 0 | 0 | 0 |
-| avg response time (мс) | 936 | 806 | +130 |
+| avg response time (мс) | 1604 | 936 | +668 |
 
 ---
 
@@ -141,7 +143,7 @@
 | Duplicate BreadcrumbList | ✅ | OK |
 | WhatsApp / brand regression | ✅ | OK |
 | Analytics regression | ✅ | OK |
-| Conversion regression | ✅ | OK |
+| Conversion regression | ❌ | Сработало — см. Critical Alerts |
 | Malformed JSON-LD | ✅ | OK |
 | Critical response time breach | ✅ | OK |
 | Internal linking leak (/admin) | ✅ | OK |
@@ -151,13 +153,13 @@
 
 ## 10. Final Verdict
 
-**Status:** STABLE  
-**Decision:** SAFE TO KEEP LIVE
+**Status:** CRITICAL  
+**Decision:** NOT SAFE UNTIL FIXED
 
 ### Required actions
 
-1. Действий не требуется — система стабильна.
+1. Проверить FloatingButtons.tsx
 
 ---
 
-**Последнее обновление:** 27.12.2026 15:28 MSK
+**Последнее обновление:** 28.12.2026 18:18 MSK

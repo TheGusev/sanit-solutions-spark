@@ -1,8 +1,8 @@
 {
-  "avg_response_ms": 936,
+  "avg_response_ms": 1604,
   "blog_urls": 203,
-  "critical_alerts": 0,
-  "date": "2026-12-27",
+  "critical_alerts": 1,
+  "date": "2026-12-28",
   "district_urls": 131,
   "mo_city_urls": 71,
   "mole_city_urls": 24,
@@ -12,7 +12,9 @@
   "seoroutes_sitemap_diff": 0,
   "service_urls": 667,
   "sitemap_total": 1077,
-  "ssl_days_left": 67,
-  "stop_conditions_triggered": [],
+  "ssl_days_left": 66,
+  "stop_conditions_triggered": [
+    "Conversion"
+  ],
   "warnings": 0
 }
