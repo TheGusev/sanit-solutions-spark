@@ -1,6 +1,6 @@
 # 🤖 MONITORING.md — goruslugimsk.ru
 
-**Дата:** 28.12.2026 | **Статус:** CRITICAL | **Финальный вердикт:** NOT SAFE UNTIL FIXED
+**Дата:** 29.12.2026 | **Статус:** CRITICAL | **Финальный вердикт:** NOT SAFE UNTIL FIXED
 
 ---
 
@@ -15,7 +15,7 @@
 
 ### Что изменилось с прошлого запуска
 
-- Появились критичные алерты: 1
+Существенных изменений не обнаружено.
 
 ---
 
@@ -31,12 +31,12 @@
 
 | URL | HTTP | Response Time | Notes |
 |---|---|---:|---|
-| / | ✅ 200 | 1179 мс | — |
-| /uslugi/dezinfekciya/ | ✅ 200 | 1244 мс | — |
-| /uslugi/dezinsekciya/ | ✅ 200 | 1058 мс | — |
-| /uslugi/deratizaciya/ | ✅ 200 | 1102 мс | — |
-| /blog/ | ✅ 200 | 3000 мс | — |
-| /contacts/ | ✅ 200 | 2041 мс | — |
+| / | ✅ 200 | 798 мс | — |
+| /uslugi/dezinfekciya/ | ✅ 200 | 775 мс | — |
+| /uslugi/dezinsekciya/ | ✅ 200 | 786 мс | — |
+| /uslugi/deratizaciya/ | ✅ 200 | 790 мс | — |
+| /blog/ | ✅ 200 | 783 мс | — |
+| /contacts/ | ✅ 200 | 631 мс | — |
 
 ---
 
@@ -107,9 +107,9 @@
 
 | Check | Result | Notes |
 |---|---|---|
-| Avg response time (key URLs) | 1604 мс | Порог: 3000 мс |
+| Avg response time (key URLs) | 760 мс | Порог: 3000 мс |
 | Largest HTML sample | 122.1 KB | Из representative audit |
-| SSL сертификат | ✅ 04.03.2027 | 66 дн. до истечения |
+| SSL сертификат | ✅ 04.03.2027 | 65 дн. до истечения |
 | PageSpeed Insights | unavailable | Источник данных не подключён |
 | Bundle size | unavailable | Не измеряется в runtime-мониторе |
 
@@ -126,9 +126,9 @@
 | MO city URLs | 71 | 71 | 0 |
 | mole city URLs | 24 | 24 | 0 |
 | representative failures | 0 | 0 | 0 |
-| critical alerts | 1 | 0 | +1 |
+| critical alerts | 1 | 1 | 0 |
 | warnings | 0 | 0 | 0 |
-| avg response time (мс) | 1604 | 936 | +668 |
+| avg response time (мс) | 760 | 1604 | -844 |
 
 ---
 
@@ -162,4 +162,4 @@
 
 ---
 
-**Последнее обновление:** 28.12.2026 18:18 MSK
+**Последнее обновление:** 29.12.2026 17:22 MSK
